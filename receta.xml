@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<receta id="RECETA-001"> 
+    <nombre>Tarta de Manzana Casera </nombre>
+
+    <tiempopreparacion>30 minutos</tiempopreparacion>
+    <tiempodecoccion>45 minutos</tiempodecoccion>
+    <raciones>8 personas</raciones>
+
+    <ingredientes> 
+        <ingrediente cantidad="4" tamaño="grandes" unidad="unidades">Manzanas</ingrediente>
+        <ingrediente cantidad="250" unidad="gramos">Harina </ingrediente>
+        <ingrediente cantidad="100" unidad="gramos">Azúcar  </ingrediente>
+        <ingrediente cantidad="120" unidad="gramos">Mantequilla </ingrediente>
+        <ingrediente cantidad="2" unidad="unidades">Huevos </ingrediente>
+        <ingrediente cantidad="1" unidad="cuchara">Canela </ingrediente>
+    </ingredientes>
+
+    <instrucciones>
+        <paso numero="1">Precalentar el horno a 180°C</paso>
+        <paso numero="2">Pelar y cortar las manzanas en láminas finas</paso>
+        <paso numero="3">En un bol, mezclar la harina, el azúcar, la mantequilla, los huevos y la canela hasta obtener una masa.</paso> 
+        <paso numero="4">Extender la mitad de la masa en un molde.</paso>
+        <paso numero="5">Colocar las láminas de manzana sobre la masa.</paso>
+        <paso numero="6">Cubrir con el resto de la masa (pueden hacerse tiras para decorar).</paso>
+        <paso numero="7">Hornear durante 45 minutos o hasta que esté dorada.</paso>
+    </instrucciones>
+
+</receta>
